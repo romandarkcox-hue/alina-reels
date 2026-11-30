@@ -23,8 +23,8 @@ const REPO = "romandarkcox-hue/alina-reels";
 const POST = 1; // код метода POST в API cron-job.org
 
 const JOBS = [
-  { title: "Алина: публикация 15:10", hours: [15], minutes: [10] },
-  { title: "Алина: публикация 18:10", hours: [18], minutes: [10] },
+  { title: "Алина: публикация 13:10", hours: [13], minutes: [10] },
+  { title: "Алина: публикация 18:20", hours: [18], minutes: [20] },
 ];
 
 const key = process.env.CRONJOB_API_KEY;
