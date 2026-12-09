@@ -46,8 +46,11 @@ def access_token():
 
 
 def make_meta(caption: str, privacy: str):
-    lines = [l.strip() for l in caption.strip().splitlines()]
-    title = re.sub(r"[<>]", "", lines[0])
+    lines = [l.strip() for l in caption.strip().splitlines() if l.strip()]
+    # название — первая строка с темой урока, а не призыв («Напишите УРОК», «ссылка в шапке»)
+    cta = re.compile(r"«?УРОК»?|в шапке|Хотите ещё|Перешлите|Подписывайтесь|^#", re.I)
+    title = next((l for l in lines if not cta.search(l)), lines[0])
+    title = re.sub(r"[<>]", "", title)
     tag = " #shorts"
     title = (title[:100 - len(tag)].rstrip() + tag)
     tags = [t.lstrip("#") for t in re.findall(r"#\w+", caption)]
