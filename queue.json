@@ -350,6 +350,13 @@
   "yt_url": "https://youtube.com/shorts/cojamrnGc0w"
  },
  {
+  "video": "videos/ded_moroz_misha.mp4",
+  "caption": "captions/ded_moroz_misha.txt",
+  "yt_caption": "captions/ded_moroz_misha_yt.txt",
+  "published": null,
+  "note": "разовая публикация 11.12 в 11:00 (cron-job.org, mode=force)"
+ },
+ {
   "video": "videos/reel59_heart_people_v2.mp4",
   "caption": "captions/reel59_heart_people_v2.txt",
   "published": null

@@ -134,7 +134,8 @@ def main():
         item = next((i for i in q if not i.get("yt_id")), None)
         if not item:
             print("В очереди нет рилсов для YouTube"); return
-    caption = (HERE / item["caption"]).read_text(encoding="utf-8")
+    # своя подпись для YouTube (первая строка — название), если задана в очереди (с 10.12, Дед Мороз)
+    caption = (HERE / item.get("yt_caption", item["caption"])).read_text(encoding="utf-8")
     print("YouTube:", item["video"])
     if a.dry_run:
         print(json.dumps(make_meta(caption, a.privacy), ensure_ascii=False, indent=1)); return
