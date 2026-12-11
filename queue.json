@@ -367,6 +367,13 @@
   "published": null
  },
  {
+  "video": "videos/ded_moroz_masha.mp4",
+  "caption": "captions/ded_moroz_masha.txt",
+  "yt_caption": "captions/ded_moroz_masha_yt.txt",
+  "published": null,
+  "note": "разовая публикация 11.12 в 17:00 (cron-job.org, mode=force), после 13:10 (рилс 59)"
+ },
+ {
   "video": "videos/reel57_squirrel_v2.mp4",
   "caption": "captions/reel57_squirrel_v2.txt",
   "published": null
