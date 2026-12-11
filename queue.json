@@ -399,5 +399,12 @@
   "video": "videos/reel38_tree_before_after_v3.mp4",
   "caption": "captions/reel38_tree_before_after_v3.txt",
   "published": null
+ },
+ {
+  "video": "videos/ded_moroz_eva.mp4",
+  "caption": "captions/ded_moroz_eva.txt",
+  "yt_caption": "captions/ded_moroz_eva_yt.txt",
+  "published": null,
+  "note": "разовая публикация 13.12 в 11:00 (cron-job.org, mode=force), после 18:20 12.12 (рилс 38v3)"
  }
 ]
