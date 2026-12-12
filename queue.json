@@ -394,16 +394,16 @@
   "yt_url": "https://youtube.com/shorts/6OiW-aQJino"
  },
  {
+  "video": "videos/reel58_grinch_card.mp4",
+  "caption": "captions/reel58_grinch_card.txt",
+  "published": null
+ },
+ {
   "video": "videos/ded_moroz_alisa.mp4",
   "caption": "captions/ded_moroz_alisa.txt",
   "yt_caption": "captions/ded_moroz_alisa_yt.txt",
   "published": null,
   "note": "разовая публикация 12.12 в 11:00 (cron-job.org, mode=force), после 18:20 11.12 (рилс 57)"
- },
- {
-  "video": "videos/reel58_grinch_card.mp4",
-  "caption": "captions/reel58_grinch_card.txt",
-  "published": null
  },
  {
   "video": "videos/reel38_tree_before_after_v3.mp4",
